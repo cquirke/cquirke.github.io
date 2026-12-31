@@ -180,6 +180,10 @@
           <b>Comparison: BurnSim 4.0 and OpenMotor</b><br>
           More weight was given to the results from BurnSim because it includes erosive burning and gives more control over the timestep. The Lenoir-Robillard erosive-burn model was used for this motor because of its accuracy with low-power, small motors. OpenMotor was used to confirm results and assess sensitivity.
         </p>
+        <figure class="project-media narrow-media">
+          <img src="../assets/srm-v1b-rocketcea-output.png" alt="Python output comparing NASA CEA ideal performance with BurnSim for the KNSB motor" width="1200" height="466" loading="lazy" />
+          <figcaption>Output of my Python script, which runs NASA CEA through RocketCEA. The ideal values are for vacuum, so the 82.6% also includes sea-level back pressure.</figcaption>
+        </figure>
         <div class="project-media">
           <img src="../assets/srm-thrust-curve.png" alt="Hand-calculated thrust curve of the SRM V1b motor, peaking at 322 N" width="1600" height="700" loading="lazy" />
         </div>
@@ -192,15 +196,51 @@
       </div>
 
       <div class="detail-block">
+        <h2 class="role-title">Ansys: Gas Flow Through the Nozzle</h2>
+        <p class="card-description">I ran the nozzle flow in Fluent as a steady axisymmetric model at the 300 psi peak pressure, with the SST k-omega turbulence model and a flame temperature of 1,520 K. The flow is sonic at the throat and reaches about Mach 2.6 inside the cone. The sharp corner at the throat sends an oblique wave to the centerline, which shows in all three plots.</p>
+        <figure class="project-media">
+          <img src="../assets/srm-v1b-fluent-flow.png" alt="Fluent contours of Mach number, static pressure and static temperature in the SRM V1b nozzle" width="1600" height="1439" loading="lazy" />
+          <figcaption>Mach number, static pressure, and static temperature. Gas flows left to right, and the bottom edge is the motor centerline.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table class="data-table">
+            <tr><th>At peak pressure</th><th>Fluent</th><th>Hand calculation</th></tr>
+            <tr><td>Thrust</td><td>304 N</td><td>313 N</td></tr>
+            <tr><td>Mass flow, relative to ideal</td><td>93%</td><td>100%</td></tr>
+          </table>
+        </div>
+        <p class="card-description">The two agree within 3% on thrust. Coarse, medium, and fine meshes agree within 0.4% on thrust and mass flow, and within about 3% on wall heating away from the throat corner.</p>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Ansys: Heating and Charring</h2>
+        <p class="card-description">I then studied a low-cost version of the nozzle made from wound paper and epoxy. The gas-side heating from the flow model drives a transient model of the solid parts. A compiled C routine adds the decomposition of paper and epoxy, the heat it absorbs, and the pyrolysis gas that leaves through the char.</p>
+        <figure class="project-media">
+          <img src="../assets/srm-v1b-fluent-charring.png" alt="Fluent contours of char fraction and pyrolysis gas flux in the paper and epoxy nozzle" width="1600" height="957" loading="lazy" />
+          <figcaption>Char fraction (1 is fully charred) and pyrolysis gas flux. The damage stays in a thin layer along the gas side.</figcaption>
+        </figure>
+        <figure class="project-media">
+          <img src="../assets/srm-v1b-nozzle-heating.png" alt="Nozzle temperature at the end of the burn and temperature history of the 0.35 mm ring" width="1700" height="635" loading="lazy" />
+          <figcaption>Left: temperature at the end of the burn. Right: temperature through the 0.35 mm break-away ring, with the range between low and high heating.</figcaption>
+        </figure>
+        <p class="card-description">The metal parts and O-rings stay between 41 and 55 °C, even one to two minutes after burnout. The throat is the uncertain part. With ordinary char reactivity it stays at 12.0 mm. With the fastest possible chemical erosion it opens to 13.4 mm, and peak pressure drops from 2.10 to 1.77 MPa.</p>
+      </div>
+
+      <div class="detail-block">
         <h2 class="role-title">What the Analysis Changed</h2>
         <p class="card-description">
-          I studied a low-cost nozzle made from wound paper and epoxy, with a thin 0.35 mm ring meant to break and relieve pressure if the motor over-pressurized. My hand calculation gave it 4.7 times margin at peak pressure, but it treated the ring as cold.<br>
+          The paper and epoxy nozzle has a thin 0.35 mm ring meant to break and relieve pressure if the motor over-pressurizes. My hand calculation gave it 4.7 times margin at peak pressure, but it treated the ring as cold.<br>
           <br>
           Fluent and Mechanical runs with heating and charring told a different story. The ring becomes too weak for normal chamber pressure 0.2 to 0.6 s into a 1.19 s burn. I stopped that design. A 0.50 mm ring behind a silicone-filled slot is predicted to hold at least 2.1 times chamber pressure, and it has to pass water and torch tests before any firing.
         </p>
-        <div class="project-media">
-          <img src="../assets/nozzle-break-away.png" alt="Pressure needed to break the ring falling below chamber pressure between 0.2 and 0.6 seconds" width="1039" height="810" loading="lazy" />
-        </div>
+        <figure class="project-media">
+          <img src="../assets/srm-v1b-release-erosion.png" alt="Pressure needed to break the ring falling below chamber pressure between 0.2 and 0.6 seconds, and throat growth from erosion" width="1700" height="656" loading="lazy" />
+          <figcaption>Left: the ring lets go where each curve crosses the black line. Right: throat growth for three erosion assumptions.</figcaption>
+        </figure>
+        <figure class="project-media">
+          <img src="../assets/srm-v1b-ring-options.png" alt="Break-away pressure for three ring designs and the temperature field of the silicone-filled slot design" width="1700" height="656" loading="lazy" />
+          <figcaption>Left: the original ring against two thicker designs. Right: temperature around the silicone-filled (RTV) slot at peak pressure.</figcaption>
+        </figure>
       </div>
 
       <div class="detail-block">

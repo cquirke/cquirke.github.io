@@ -116,6 +116,14 @@
       <div class="detail-block">
         <h2 class="role-title">Motor Model</h2>
         <p class="card-description">I wrote a fourth-order Runge-Kutta simulation of the AeroTech M1845 in MATLAB. It solves chamber pressure and grain burn-back together, with a nozzle divergence factor of 0.983 and a c* efficiency of 0.85. Peak thrust came out at 2,439 N, 0.6% above the manufacturer. Total impulse was 8.9% high.</p>
+        <figure class="project-media">
+          <img src="../assets/omega-matlab-rk4.png" alt="MATLAB fourth-order Runge-Kutta loop for chamber pressure, grain core diameter and grain length" width="1600" height="1018" loading="lazy" />
+          <figcaption>The solver loop: chamber pressure, core diameter, and grain length advance together.</figcaption>
+        </figure>
+        <figure class="project-media">
+          <img src="../assets/omega-matlab-results.png" alt="MATLAB thrust and chamber pressure curves with printed peak thrust, total impulse and specific impulse" width="1600" height="1073" loading="lazy" />
+          <figcaption>MATLAB output for the M1845, with the manufacturer's values in the comments.</figcaption>
+        </figure>
         <p class="card-description">Months later I rebuilt openMotor's method in MATLAB to find out why. The error came from four places: the thrust-coefficient term, the number of burning end faces, an efficiency applied twice, and the definition of chamber volume. The new solver matches openMotor and lands within 1.2% of the published impulse for our 2027 motor.</p>
       </div>
 

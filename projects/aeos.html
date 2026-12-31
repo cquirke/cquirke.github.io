@@ -134,6 +134,33 @@
           <img src="../assets/aeos-wall-temperature-heat-flux.png" alt="Heat flux, wall temperature and coolant temperature along the AEOS chamber" width="1600" height="1033" loading="lazy" />
           <figcaption>Predicted heat flux and temperatures from injector to nozzle exit.</figcaption>
         </figure>
+        <figure class="code-figure">
+          <pre><code>def balance(T):
+    q = hg0*ar**-0.9/((0.5*T/Tc_K*g+0.5)**0.68*g**0.12)*(Taw-T)
+    Tm = T
+    for _ in range(3):
+        Tm = T-0.5*q*t_w/k_wall(Tm)
+    Tcw = T-q*t_w/k_wall(Tm)
+    m = math.sqrt(2*hc/(k_wall(Tcw)*rib))
+    fin = math.tanh(m*h_ch)/(m*h_ch)
+    return q, Tcw, q*r/(r+t_w)-hc*(Tcw-Tb)*(w+2*fin*h_ch)/pitch
+Tw = solve(lambda T: balance(T)[2], Tb+0.5, Taw-1)
+q, Tcw, _ = balance(Tw)
+H += q*2*math.pi*r*ds/flow</code></pre>
+          <figcaption>Python excerpt: the heat balance solved for wall temperature at each station, with Bartz on the gas side and the ribs as fins.</figcaption>
+        </figure>
+        <figure class="code-figure">
+          <pre><code>Throat diameter                      19.16 mm
+Peak heat flux                       6.819 MW/m2
+Hottest wall, gas side               827.5 K
+Hottest wall, fuel side              683.5 K
+Fuel leaving the jacket              421.7 K
+Jacket pressure drop                   3.3 bar
+Fuel heating used before boiling: 58 % (want 80 or less)
+Boiling margin: 0.92 (want above 1)
+Liquid film lasts from 135 to 159 mm</code></pre>
+          <figcaption>Part of the printed output for the current design. The boiling margin is the limit it still misses.</figcaption>
+        </figure>
       </div>
 
       <div class="detail-block">
