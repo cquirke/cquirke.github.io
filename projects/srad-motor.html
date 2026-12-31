@@ -3,16 +3,69 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SRAD H-Class Solid Rocket Motor | Collin Quirke</title>
+  <title>Student-Designed Solid Rocket Motor (38 mm) | Collin Quirke</title>
+  <meta name="description" content="38 mm H-class solid rocket motor designed from hand calculations to drawings, with BurnSim, Ansys nozzle charring analysis, a test stand and a 1 kHz DAQ." />
+  <meta name="author" content="Collin Quirke" />
+  <link rel="canonical" href="https://cquirke.github.io/projects/srad-motor.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Collin Quirke Engineering Portfolio" />
+  <meta property="og:title" content="Student-Designed Solid Rocket Motor (38 mm) | Collin Quirke" />
+  <meta property="og:description" content="38 mm H-class solid rocket motor designed from hand calculations to drawings, with BurnSim, Ansys nozzle charring analysis, a test stand and a 1 kHz DAQ." />
+  <meta property="og:url" content="https://cquirke.github.io/projects/srad-motor.html" />
+  <meta property="og:image" content="https://cquirke.github.io/assets/og-srad-motor.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" />
   <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "SRAD H-Class Solid Rocket Motor",
+      "description": "38 mm H-class solid rocket motor designed from hand calculations to drawings, with BurnSim, Ansys nozzle charring analysis, a test stand and a 1 kHz DAQ.",
+      "image": "https://cquirke.github.io/assets/og-srad-motor.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Collin Quirke",
+        "url": "https://cquirke.github.io/"
+      },
+      "dateModified": "2026-12-31",
+      "mainEntityOfPage": "https://cquirke.github.io/projects/srad-motor.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Collin Quirke",
+          "item": "https://cquirke.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SRAD H-Class Solid Rocket Motor",
+          "item": "https://cquirke.github.io/projects/srad-motor.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 
   <nav class="navbar">
-    <a href="../index.html#top" class="nav-brand">COLLIN QUIRKE</a>
+    <a href="../index.html" class="nav-brand">COLLIN QUIRKE</a>
     <ul class="nav-links">
-      <li><a href="../index.html#projects">&larr; Back to Projects</a></li>
-      <li><a href="../Collin_Quirke_ResumeGITHUB.pdf" target="_blank" class="btn-resume">Resume</a></li>
+      <li><a href="../index.html#projects">All projects</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a href="../Collin_Quirke_Resume.pdf" target="_blank" class="btn-resume">Resume</a></li>
     </ul>
   </nav>
 
@@ -93,10 +146,10 @@
           Additionally, the plot shown illustrates the balance between pressure, mass flux, and mass flow rate.<br>
         </p>
         <div class="project-media">
-          <img src="../assets/MatrixMatlab_SRM_V1b.png" alt="Characteristic decision matrix" />
+          <img src="../assets/MatrixMatlab_SRM_V1b.png" alt="Characteristic decision matrix" width="927" height="360" loading="lazy" />
         </div>
         <div class="project-media">
-          <img src="../assets/P.G.m_BurnSim_SRM_V1b.png" alt="Characteristic plot" />
+          <img src="../assets/P.G.m_BurnSim_SRM_V1b.png" alt="Characteristic plot" width="1248" height="400" loading="lazy" />
         </div>
 
         <h2 class="role-title">Hardware</h2>
@@ -110,7 +163,7 @@
           Materials were chosen based on their physical characteristics and considered for ease of manufacturing. Although graphite is typical, it was not chosen due to manufacturing cost. Factors that allowed us to make this decision included the conservative chamber pressure and the design of the phenolic insert for single use.<br>
         </p>
         <div class="project-media">
-          <img src="../assets/srm-v1b-section.png" alt="Section view of the SRM V1b motor: forward closure, three grains, nozzle and carrier" />
+          <img src="../assets/srm-v1b-section.png" alt="Section view of the SRM V1b motor: forward closure, three grains, nozzle and carrier" width="1200" height="500" loading="lazy" />
         </div>
 
         <h2 class="role-title">Motor Performance</h2>
@@ -128,10 +181,13 @@
           More weight was given to the results from BurnSim because it includes erosive burning and gives more control over the timestep. The Lenoir-Robillard erosive-burn model was used for this motor because of its accuracy with low-power, small motors. OpenMotor was used to confirm results and assess sensitivity.
         </p>
         <div class="project-media">
-          <img src="../assets/Thrust.Kn_BurnSim_SRM_V1b.png" alt="Thrust and Kn versus time" />
+          <img src="../assets/srm-thrust-curve.png" alt="Hand-calculated thrust curve of the SRM V1b motor, peaking at 322 N" width="1600" height="700" loading="lazy" />
         </div>
         <div class="project-media">
-          <img src="../assets/Plot_OpenMotor_SRM_V1b.png" alt="OpenMotor results" />
+          <img src="../assets/Thrust.Kn_BurnSim_SRM_V1b.png" alt="Thrust and Kn versus time" width="1248" height="400" loading="lazy" />
+        </div>
+        <div class="project-media">
+          <img src="../assets/Plot_OpenMotor_SRM_V1b.png" alt="OpenMotor results" width="632" height="602" loading="lazy" />
         </div>
       </div>
 
@@ -143,7 +199,7 @@
           Fluent and Mechanical runs with heating and charring told a different story. The ring becomes too weak for normal chamber pressure 0.2 to 0.6 s into a 1.19 s burn. I stopped that design. A 0.50 mm ring behind a silicone-filled slot is predicted to hold at least 2.1 times chamber pressure, and it has to pass water and torch tests before any firing.
         </p>
         <div class="project-media">
-          <img src="../assets/nozzle-break-away.png" alt="Pressure needed to break the ring falling below chamber pressure between 0.2 and 0.6 seconds" />
+          <img src="../assets/nozzle-break-away.png" alt="Pressure needed to break the ring falling below chamber pressure between 0.2 and 0.6 seconds" width="1039" height="810" loading="lazy" />
         </div>
       </div>
 
@@ -153,10 +209,10 @@
           The motor stands nozzle-up on a floating plate carried only by two 100 kg load cells, so friction in the guides stays out of the thrust reading. A Raspberry Pi Pico W logs thrust at 1 kHz, along with chamber pressure and two thermocouples, to an SD card with a flash backup. The board only records. It has no firing output, so a software fault cannot ignite the motor. The stand and electronics are designed but not yet built.
         </p>
         <div class="project-media">
-          <img src="../assets/test-stand-v2.png" alt="Vertical test stand assembly in SOLIDWORKS" style="max-width: 420px; margin: 0 auto;" />
+          <img src="../assets/test-stand-v2.png" alt="Vertical test stand assembly in SOLIDWORKS" style="max-width: 420px; margin: 0 auto;" width="500" height="680" loading="lazy" />
         </div>
         <div class="project-media">
-          <img src="../assets/hotfire-daq-schematic.png" alt="Breadboard schematic of the data acquisition system" />
+          <img src="../assets/hotfire-daq-schematic.png" alt="Breadboard schematic of the data acquisition system" width="1600" height="1094" loading="lazy" />
         </div>
       </div>
 
@@ -167,6 +223,11 @@
           <br>
           Next: water-pressure tests of the nozzle and a proof test of the case. Whether to fire depends on those results.
         </p>
+      </div>
+
+      <div class="next-links">
+        <span class="spec-label">Related</span>
+        <a href="exodus.html" class="project-link">Exodus propulsion</a> <a href="omega.html" class="project-link">Project Omega</a>
       </div>
 
     </section>

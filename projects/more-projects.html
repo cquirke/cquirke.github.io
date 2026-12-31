@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wind Tunnel, FEA and Mechanism Projects | Collin Quirke</title>
+  <meta name="description" content="More projects by Collin Quirke: a wind tunnel built and tested, a can crusher with FEA, a four-bar crane mechanism and a competition UAV with a servo gripper." />
+  <meta name="author" content="Collin Quirke" />
+  <link rel="canonical" href="https://cquirke.github.io/projects/more-projects.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Collin Quirke Engineering Portfolio" />
+  <meta property="og:title" content="Wind Tunnel, FEA and Mechanism Projects | Collin Quirke" />
+  <meta property="og:description" content="More projects by Collin Quirke: a wind tunnel built and tested, a can crusher with FEA, a four-bar crane mechanism and a competition UAV with a servo gripper." />
+  <meta property="og:url" content="https://cquirke.github.io/projects/more-projects.html" />
+  <meta property="og:image" content="https://cquirke.github.io/assets/og-more-projects.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "More Engineering Projects",
+      "description": "More projects by Collin Quirke: a wind tunnel built and tested, a can crusher with FEA, a four-bar crane mechanism and a competition UAV with a servo gripper.",
+      "image": "https://cquirke.github.io/assets/og-more-projects.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Collin Quirke",
+        "url": "https://cquirke.github.io/"
+      },
+      "dateModified": "2026-12-31",
+      "mainEntityOfPage": "https://cquirke.github.io/projects/more-projects.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Collin Quirke",
+          "item": "https://cquirke.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "More Engineering Projects",
+          "item": "https://cquirke.github.io/projects/more-projects.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="../index.html" class="nav-brand">COLLIN QUIRKE</a>
+    <ul class="nav-links">
+      <li><a href="../index.html#projects">All projects</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a href="../Collin_Quirke_Resume.pdf" target="_blank" class="btn-resume">Resume</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <section id="project-hero">
+      <div class="section-title">PROJECT // MORE-09</div>
+      <div class="detail-hero">
+        <h1 class="hero-title">More Engineering Projects</h1>
+        <p class="hero-subtitle">Wind tunnel, can crusher, four-bar crane, and UAV</p>
+        <div class="tech-tags">
+          <span class="tag">Fluid Mechanics</span>
+          <span class="tag">FEA</span>
+          <span class="tag">Kinematics</span>
+          <span class="tag">Fabrication</span>
+          <span class="tag">MATLAB</span>
+        </div>
+        <div class="stat-strip">
+          <div class="stat">
+            <span class="stat-num">3.72 m/s</span>
+            <span class="stat-label">wind tunnel speed, measured</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">4.8 : 1</span>
+            <span class="stat-label">can crusher force reduction</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">16 in</span>
+            <span class="stat-label">crane boom height</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">2024</span>
+            <span class="stat-label">UAV at TSA Nationals</span>
+          </div>
+        </div>
+        <div class="project-media hero-media">
+          <img src="../assets/wind-tunnel.jpg" alt="Scale model cow on a balance inside the wind tunnel test section" width="1400" height="1019" />
+        </div>
+      </div>
+    </section>
+
+    <section id="project-detail">
+
+      <div class="detail-block">
+        <h2 class="role-title">Tabletop Wind Tunnel</h2>
+        <p class="card-description">Designed, built, and tested with Trent Kauffman and Layla Zehr for ENGR 315, Fluid Dynamics. The tunnel has a 6:1 contraction, a 9 x 9 in test section, and a flow straightener. We used it to measure lift and drag on a 1:19 scale cow.</p>
+        <p class="card-description">An energy balance with minor losses predicted 6.44 m/s. We measured 3.72 m/s. The outlet jet filled 49% of the exit, which points to separation in the 20° diffuser, and the fan supplied about 9 Pa instead of the assumed 20 Pa. The scale also read ten times the lift the model could make. We traced that to 3.7 Pa of suction on the underside of the plate.</p>
+        <p class="card-description">Lesson: measure the fan curve first, and use a 7 to 10° diffuser.</p>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Can Crusher</h2>
+        <p class="card-description">Designed and built from scrap with L. Beasley and J. Stein for ENGR 330, Mechanics of Materials. A long lever cuts the 169 lbf needed to crush a can to about 35.5 lbf at the handle. SolidWorks Simulation put the highest stress, 55.1 MPa, at the pivot linkages, with a safety factor above 2.</p>
+        <figure class="project-media">
+          <img src="../assets/can-crusher-fea.jpg" alt="Finite element stress result of the can crusher under a 35.5 pound handle load" width="868" height="582" loading="lazy" />
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Four-Bar Crane</h2>
+        <p class="card-description">Designed and built with W. Clark and L. Hale for ENGR 240, Dynamics. We solved the link lengths in MATLAB from the boom's two end positions, then found velocities, accelerations, and joint forces. A linear actuator drives the 16.5 in boom. The built model moved as predicted, with small deviations from hand fabrication.</p>
+        <figure class="project-media">
+          <img src="../assets/four-bar-crane-cad.jpg" alt="CAD, MATLAB animation frame and geometry of the four-bar crane" width="1100" height="829" loading="lazy" />
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Competition UAV</h2>
+        <p class="card-description">Built for the 2024 TSA Nationals in Orlando. I worked on a four-motor FPV drone with a 3D-printed gripper driven by a 20 kg servo, a laser for aiming drops, and a separate circuit for the payload.</p>
+        <figure class="project-media">
+          <img src="../assets/UAV_CAD.jpeg" alt="CAD model of the UAV with its gripper" width="701" height="559" loading="lazy" />
+        </figure>
+      </div>
+
+      <div class="next-links">
+        <span class="spec-label">Related</span>
+        <a href="heat-exchanger.html" class="project-link">Shell-and-tube heat exchanger</a> <a href="l2-cert.html" class="project-link">Certification rocket</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Collin Quirke.</span>
+    <span>Built in GitHub from scratch.</span>
+  </footer>
+
+</body>
+</html>

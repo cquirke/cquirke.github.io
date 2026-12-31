@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PropSuite Rocket Motor Analysis Software | Collin Quirke</title>
+  <meta name="description" content="PropSuite is an internal Liberty Rocketry app that predicts motor performance, reads flight logs and scores each flight against its prediction." />
+  <meta name="author" content="Collin Quirke" />
+  <link rel="canonical" href="https://cquirke.github.io/projects/propsuite.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Collin Quirke Engineering Portfolio" />
+  <meta property="og:title" content="PropSuite Rocket Motor Analysis Software | Collin Quirke" />
+  <meta property="og:description" content="PropSuite is an internal Liberty Rocketry app that predicts motor performance, reads flight logs and scores each flight against its prediction." />
+  <meta property="og:url" content="https://cquirke.github.io/projects/propsuite.html" />
+  <meta property="og:image" content="https://cquirke.github.io/assets/og-propsuite.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "PropSuite: Motor and Flight Analysis App",
+      "description": "PropSuite is an internal Liberty Rocketry app that predicts motor performance, reads flight logs and scores each flight against its prediction.",
+      "image": "https://cquirke.github.io/assets/og-propsuite.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Collin Quirke",
+        "url": "https://cquirke.github.io/"
+      },
+      "dateModified": "2026-12-31",
+      "mainEntityOfPage": "https://cquirke.github.io/projects/propsuite.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Collin Quirke",
+          "item": "https://cquirke.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PropSuite: Motor and Flight Analysis App",
+          "item": "https://cquirke.github.io/projects/propsuite.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="../index.html" class="nav-brand">COLLIN QUIRKE</a>
+    <ul class="nav-links">
+      <li><a href="../index.html#projects">All projects</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a href="../Collin_Quirke_Resume.pdf" target="_blank" class="btn-resume">Resume</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <section id="project-hero">
+      <div class="section-title">PROJECT // TOOL-02</div>
+      <div class="detail-hero">
+        <h1 class="hero-title">PropSuite: Motor and Flight Analysis App</h1>
+        <p class="hero-subtitle">An internal tool for Liberty Rocketry's propulsion team</p>
+        <div class="tech-tags">
+          <span class="tag">Python</span>
+          <span class="tag">MATLAB</span>
+          <span class="tag">Internal Ballistics</span>
+          <span class="tag">Flight Data</span>
+          <span class="tag">Software</span>
+        </div>
+        <div class="stat-strip">
+          <div class="stat">
+            <span class="stat-num">1.2%</span>
+            <span class="stat-label">below published impulse for the M2500T</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">4</span>
+            <span class="stat-label">engineering models built in</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">v0.3</span>
+            <span class="stat-label">prototype, in team review</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">Internal</span>
+            <span class="stat-label">team use only</span>
+          </div>
+        </div>
+        <div class="project-media hero-media">
+          <img src="../assets/propsuite-motor-screen.jpg" alt="PropSuite prediction of thrust, chamber pressure and burn area ratio for the M2500T motor" width="960" height="600" style="object-fit: contain; background: #fff;" />
+        </div>
+      </div>
+    </section>
+
+    <section id="project-detail">
+
+      <div class="detail-block">
+        <h2 class="role-title">What It Is</h2>
+        <p class="card-description">Liberty Rocketry flies commercial motors, so our flights are our test stand. PropSuite is the desktop app I am leading to make use of that. It predicts what a motor should do, reads the flight computer's log, and shows how close the flight came.</p>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">What It Does</h2>
+        <ul class="detail-list">
+          <li>imports motor designs and vehicle files the team already uses</li>
+          <li>simulates thrust and chamber pressure with the open-source openMotor engine</li>
+          <li>compares each flight with its prediction on impulse, burn time, thrust, and altitude, and gives a pass or fail</li>
+          <li>runs first-order nozzle flow, case heating, case stress, and vibration models</li>
+          <li>marks every input as measured, assumed, or placeholder, so a result is never more certain than its data</li>
+        </ul>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">How I Checked the Physics</h2>
+        <p class="card-description">I ported the ballistics solver to MATLAB and compared the two. Both give 9,556 N·s and a 3.90 s burn for the AeroTech M2500T. The published impulse is 9,671 N·s.</p>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">The Plan</h2>
+        <ul class="detail-list">
+          <li><b>Now:</b> prototype in team review.</li>
+          <li><b>Phase 1:</b> assess one past flight end to end with real as-built data, and agree on the pass criteria.</li>
+          <li><b>Phase 2:</b> predictions with uncertainty bands, and models checked against Ansys.</li>
+          <li><b>Phase 3:</b> link CAD, Ansys, and flight data so a new member can go from install to a flight assessment in one sitting.</li>
+        </ul>
+        <p class="card-description">PropSuite is for team use, so the code and flight data are not shared here. I am glad to talk through the approach in an interview.</p>
+      </div>
+
+      <div class="next-links">
+        <span class="spec-label">Related</span>
+        <a href="exodus.html" class="project-link">Exodus propulsion</a> <a href="omega.html" class="project-link">Project Omega</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Collin Quirke.</span>
+    <span>Built in GitHub from scratch.</span>
+  </footer>
+
+</body>
+</html>

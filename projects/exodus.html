@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exodus Rocket Propulsion, CFD and FEA | Collin Quirke</title>
+  <meta name="description" content="Propulsion lead for Liberty Rocketry&#x27;s Exodus rocket: M-class motor selection, aft section and airbrake CAD, Ansys Fluent plume CFD, charring and joint FEA." />
+  <meta name="author" content="Collin Quirke" />
+  <link rel="canonical" href="https://cquirke.github.io/projects/exodus.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Collin Quirke Engineering Portfolio" />
+  <meta property="og:title" content="Exodus Rocket Propulsion, CFD and FEA | Collin Quirke" />
+  <meta property="og:description" content="Propulsion lead for Liberty Rocketry&#x27;s Exodus rocket: M-class motor selection, aft section and airbrake CAD, Ansys Fluent plume CFD, charring and joint FEA." />
+  <meta property="og:url" content="https://cquirke.github.io/projects/exodus.html" />
+  <meta property="og:image" content="https://cquirke.github.io/assets/og-exodus.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Exodus: Propulsion for Liberty's 2027 Rocket",
+      "description": "Propulsion lead for Liberty Rocketry's Exodus rocket: M-class motor selection, aft section and airbrake CAD, Ansys Fluent plume CFD, charring and joint FEA.",
+      "image": "https://cquirke.github.io/assets/og-exodus.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Collin Quirke",
+        "url": "https://cquirke.github.io/"
+      },
+      "dateModified": "2026-12-31",
+      "mainEntityOfPage": "https://cquirke.github.io/projects/exodus.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Collin Quirke",
+          "item": "https://cquirke.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Exodus: Propulsion for Liberty's 2027 Rocket",
+          "item": "https://cquirke.github.io/projects/exodus.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="../index.html" class="nav-brand">COLLIN QUIRKE</a>
+    <ul class="nav-links">
+      <li><a href="../index.html#projects">All projects</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a href="../Collin_Quirke_Resume.pdf" target="_blank" class="btn-resume">Resume</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <section id="project-hero">
+      <div class="section-title">PROJECT // IREC-08</div>
+      <div class="detail-hero">
+        <h1 class="hero-title">Exodus: Propulsion for Liberty's 2027 Rocket</h1>
+        <p class="hero-subtitle">Motor selection, aft-section CAD, and thermal, structural, and flow analysis</p>
+        <div class="tech-tags">
+          <span class="tag">Propulsion Lead</span>
+          <span class="tag">ANSYS Fluent</span>
+          <span class="tag">ANSYS Mechanical</span>
+          <span class="tag">SolidWorks</span>
+          <span class="tag">OpenRocket</span>
+          <span class="tag">openMotor</span>
+        </div>
+        <div class="stat-strip">
+          <div class="stat">
+            <span class="stat-num">9,671 N·s</span>
+            <span class="stat-label">AeroTech M2500T motor</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">3,426 m</span>
+            <span class="stat-label">simulated apogee, airbrakes closed</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">316 N</span>
+            <span class="stat-label">drag at Mach 0.85</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">63 °C</span>
+            <span class="stat-label">predicted peak case temperature</span>
+          </div>
+        </div>
+        <div class="project-media hero-media">
+          <img src="../assets/exodus-aft-section-motor-cad.jpg" alt="Section view of the Exodus aft end with the M2500T motor, centering rings, fin can, boat tail and airbrakes" width="1500" height="1186" />
+        </div>
+      </div>
+    </section>
+
+    <section id="project-detail">
+
+      <div class="detail-block">
+        <h2 class="role-title">The Goal</h2>
+        <p class="card-description">Exodus is Liberty Rocketry's competition vehicle for the 2026–27 season. It has to carry its payload to 10,000 ft (3,048 m) and come back ready to fly again. Last year's rocket fell 8% short of that altitude, so this vehicle carries a stronger motor and the team's new airbrakes to take off the excess.</p>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">My Role</h2>
+        <p class="card-description">I lead the propulsion sub-team. My work on Exodus covers:</p>
+        <ul class="detail-list">
+          <li>choosing the motor and defending the choice at design review</li>
+          <li>CAD of the motor, motor tube, centering rings, and boat tail, and fitting the airbrakes into the vehicle assembly</li>
+          <li>predicting how the motor loads and heats its own case and the airframe around it</li>
+          <li>keeping the CAD, motor file, and flight simulation in agreement</li>
+        </ul>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Choosing the Motor</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <tr><th>Motor</th><th>Apogee</th><th>Max acceleration</th><th>Off the rail</th><th>Reload</th></tr>
+            <tr><td>M1845 (flown in 2026)</td><td>2,782 m</td><td>8.0 g</td><td>26.0 m/s</td><td>$642</td></tr>
+            <tr><td><b>M2500 (selected)</b></td><td><b>3,413 m</b></td><td><b>9.2 g</b></td><td><b>28.9 m/s</b></td><td><b>$860</b></td></tr>
+            <tr><td>M6000</td><td>3,368 m</td><td>24.5 g</td><td>43.2 m/s</td><td>$898</td></tr>
+            <tr><td>M3400</td><td>3,585 m</td><td>12.8 g</td><td>32.9 m/s</td><td>$987</td></tr>
+          </table>
+        </div>
+        <p class="card-description">The M2500T clears the target without the M6000's 24.5 g launch. It also keeps us on hardware the team already knows how to assemble. It overshoots by about 12% with the airbrakes closed, and the airbrakes are there to trim that.</p>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Vehicle CAD and Airbrakes</h2>
+        <p class="card-description">The vehicle assembly brings the nose cone, airframe, airbrakes, fin can, boat tail, and motor together in SolidWorks. Three curved carbon flaps sit flush with the airframe just above the motor and hinge outward to add drag after burnout. Placing them there puts the mechanism close to the forward end of the motor, so the propulsion and airbrake layouts have to be designed together.</p>
+        <figure class="project-media">
+          <img src="../assets/exodus-rocket-cad.jpg" alt="Full Exodus rocket assembly in SolidWorks" width="1600" height="611" loading="lazy" />
+          <figcaption>Full vehicle, 3.2 m long.</figcaption>
+        </figure>
+        <figure class="project-media">
+          <img src="../assets/exodus-aft-airbrakes-cad.jpg" alt="Exodus aft section with airbrake flaps, fin fillets and boat tail" width="1500" height="1250" loading="lazy" />
+        </figure>
+        <figure class="project-media">
+          <img src="../assets/exodus-airbrakes-cad.jpg" alt="Three airbrake flaps on their hinge ring" width="924" height="836" loading="lazy" />
+          <figcaption>Airbrake flaps and hinge ring. The actuator is still in design.</figcaption>
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Thermal: Will the Case Overheat?</h2>
+        <p class="card-description">I modeled the phenolic nozzle and liner in Fluent with a compiled routine for resin decomposition, pyrolysis-gas cooling, and carbon oxidation. A first model without charring put the case at 140 °C after burnout. Adding the decomposition physics brought that down to 63 °C, and only 68 °C with the heating doubled.</p>
+        <p class="card-description">The throat is predicted to open from 25.4 to 26.9 mm during the burn, which lowers pressure toward the end.</p>
+        <figure class="project-media">
+          <img src="../assets/m2500t-charring-case-temperature.png" alt="Throat diameter during the burn and case temperature after burnout for four heating cases" width="1600" height="708" loading="lazy" />
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Structure: The Aft Joint</h2>
+        <p class="card-description">The threaded aft closure carries the full pressure load. At 4.99 MPa, the pressure that gives the certified 3,711 N peak thrust, stress reaches yield only at the first engaged thread and the relief groove. Permanent strain begins at about 1.05 times that pressure. The elastic-plastic model stopped converging at 2.13 times, which is a lower bound and not a burst pressure.</p>
+        <figure class="project-media">
+          <img src="../assets/m2500t-aft-joint.png" alt="Stress in the threaded aft joint as a percentage of yield" width="1600" height="501" loading="lazy" />
+          <figcaption>Aft joint at peak pressure, stress as a percentage of 6061-T6 yield.</figcaption>
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Flow: Plume and Drag</h2>
+        <p class="card-description">I ran the motor plume on the pad and in a Mach 0.85 airstream, then a 3D 60° sector with the real fin, fillet, and boat tail. Total drag is 316 N with the motor burning. Fins make 85 N and body tubes 79 N, so surface finish and fin edges matter more than the nose (36 N).</p>
+        <figure class="project-media">
+          <img src="../assets/m2500t-plume.png" alt="Mach number contours of the motor plume in flight" width="1536" height="360" loading="lazy" />
+          <figcaption>Mach number from 0 (blue) to 4.2 (red) at Mach 0.85 flight.</figcaption>
+        </figure>
+        <figure class="project-media">
+          <img src="../assets/exodus-fin-pressure-fluent.jpg" alt="Static pressure on the fins and boat tail at Mach 0.85" width="1600" height="750" loading="lazy" />
+          <figcaption>Static pressure on the fins, fillets, and boat tail.</figcaption>
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">What Comes Next</h2>
+        <p class="card-description">The phenolic properties come from published ranges, and the 3D flow uses a single mesh with the airbrakes closed. The next runs are a mesh study and the airbrakes-open case. After the first flight, the measured acceleration and altitude replace these assumptions.</p>
+      </div>
+
+      <div class="next-links">
+        <span class="spec-label">Related</span>
+        <a href="omega.html" class="project-link">Project Omega</a> <a href="propsuite.html" class="project-link">PropSuite</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Collin Quirke.</span>
+    <span>Built in GitHub from scratch.</span>
+  </footer>
+
+</body>
+</html>

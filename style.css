@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
-
 /* ==========================================================================
    1. CORE VARIABLES & RESET
    ========================================================================== */
@@ -11,7 +9,7 @@
 
   --text-primary: #eef0f2;
   --text-muted: #93979e;
-  --text-dim: #55585f;
+  --text-dim: #7d828b;
 
   --accent-cyan: #45c6f5;
   --accent-amber: #f0a94e;
@@ -343,6 +341,7 @@ section:last-of-type {
 
 .gallery-card img {
   width: auto !important;
+  max-width: none;
   height: 100% !important;
   object-fit: contain !important;
   display: block;
@@ -771,3 +770,48 @@ footer a:hover {
     display: none;
   }
 }
+
+/* ==========================================================================
+   11. CARDS, STATS, TABLES, ROLES
+   ========================================================================== */
+.group-title { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; margin: 40px 0 18px; }
+.section-title + .group-title { margin-top: 0; }
+.card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card { display: flex; flex-direction: column; background: var(--bg-secondary); border: 1px solid var(--accent-border); border-radius: var(--radius-md); overflow: hidden; text-decoration: none; transition: border-color 0.2s ease; }
+.card:hover { border-color: var(--accent-cyan); }
+.card-image { aspect-ratio: 16 / 10; overflow: hidden; background: #c4c8d3; }
+.card-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card-body { padding: 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.card-title { font-family: var(--font-display); font-size: 1.08rem; font-weight: 600; color: var(--text-primary); line-height: 1.3; }
+.card-body p { color: var(--text-muted); font-size: 0.92rem; line-height: 1.5; }
+.card-facts { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--accent-border); font-family: var(--font-mono); font-size: 0.74rem; color: var(--accent-cyan); line-height: 1.5; }
+
+.stat-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin: 28px 0; padding-top: 20px; border-top: 1px solid var(--accent-border); }
+.stat-strip .stat-num { display: block; font-family: var(--font-display); font-size: 1.4rem; font-weight: 600; color: var(--text-primary); line-height: 1.25; }
+.stat-strip .stat-label { display: block; font-size: 0.84rem; color: var(--text-muted); margin-top: 4px; line-height: 1.4; }
+.hero-media { margin-top: 0; }
+.hero-media img { max-height: 520px; object-fit: cover; }
+
+.table-wrap { overflow-x: auto; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.data-table th, .data-table td { text-align: left; vertical-align: top; padding: 10px 14px 10px 0; border-bottom: 1px solid var(--accent-border); color: var(--text-muted); }
+.data-table th { font-family: var(--font-mono); font-size: 0.76rem; font-weight: 500; }
+.data-table b { color: var(--text-primary); font-weight: 600; }
+.detail-list { margin-left: 1.1rem; color: var(--text-muted); font-size: 0.98rem; max-width: 70ch; display: grid; gap: 8px; }
+.detail-list b { color: var(--text-primary); font-weight: 600; }
+.detail-block .card-description { margin-bottom: 0; }
+
+.role-list { display: grid; gap: 26px; }
+.role { display: grid; grid-template-columns: 180px 1fr; gap: 40px; }
+.role-date { font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-muted); padding-top: 3px; }
+.role p { color: var(--text-muted); font-size: 0.95rem; max-width: 68ch; margin-top: 6px; }
+.skill-groups { display: grid; gap: 10px; color: var(--text-muted); font-size: 0.95rem; }
+.skill-groups .spec-label { display: inline-block; width: 90px; font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-cyan); }
+.next-links { display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: baseline; padding-top: 28px; border-top: 1px solid var(--accent-border); }
+.next-links .spec-label { font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted); }
+
+@media (max-width: 900px) { .card-grid { grid-template-columns: repeat(2, 1fr); } .stat-strip { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .card-grid { grid-template-columns: 1fr; } .role { grid-template-columns: 1fr; gap: 6px; } .skill-groups .spec-label { display: block; } }
+
+.hero-panel .vitals-row { display: grid; grid-template-columns: repeat(2, minmax(0, 260px)); gap: 20px 40px; }
+@media (max-width: 760px) { .hero-panel .vitals-row { grid-template-columns: 1fr 1fr; gap: 16px 20px; } }

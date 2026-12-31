@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cquirke.github.io/sitemap.xml

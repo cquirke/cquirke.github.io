@@ -3,17 +3,69 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Sizing and regenerative cooling study of a 1 kN nitrous oxide and ethanol rocket engine." />
-  <title>AEOS Liquid Engine | Collin Quirke</title>
+  <title>AEOS Regeneratively Cooled Rocket Engine | Collin Quirke</title>
+  <meta name="description" content="Design, build and test of a 1 kN nitrous oxide / ethanol rocket engine with regenerative and film cooling: CEA, Bartz heat transfer, L* and boiling margin." />
+  <meta name="author" content="Collin Quirke" />
+  <link rel="canonical" href="https://cquirke.github.io/projects/aeos.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Collin Quirke Engineering Portfolio" />
+  <meta property="og:title" content="AEOS Regeneratively Cooled Rocket Engine | Collin Quirke" />
+  <meta property="og:description" content="Design, build and test of a 1 kN nitrous oxide / ethanol rocket engine with regenerative and film cooling: CEA, Bartz heat transfer, L* and boiling margin." />
+  <meta property="og:url" content="https://cquirke.github.io/projects/aeos.html" />
+  <meta property="og:image" content="https://cquirke.github.io/assets/og-aeos.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" />
   <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "AEOS: Regeneratively Cooled Liquid Engine",
+      "description": "Design, build and test of a 1 kN nitrous oxide / ethanol rocket engine with regenerative and film cooling: CEA, Bartz heat transfer, L* and boiling margin.",
+      "image": "https://cquirke.github.io/assets/og-aeos.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Collin Quirke",
+        "url": "https://cquirke.github.io/"
+      },
+      "dateModified": "2026-12-31",
+      "mainEntityOfPage": "https://cquirke.github.io/projects/aeos.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Collin Quirke",
+          "item": "https://cquirke.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AEOS: Regeneratively Cooled Liquid Engine",
+          "item": "https://cquirke.github.io/projects/aeos.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 
   <nav class="navbar">
-    <a href="../index.html#top" class="nav-brand">COLLIN QUIRKE</a>
+    <a href="../index.html" class="nav-brand">COLLIN QUIRKE</a>
     <ul class="nav-links">
-      <li><a href="../index.html#projects">&larr; Back to Projects</a></li>
-      <li><a href="../Collin_Quirke_ResumeGITHUB.pdf" target="_blank" class="btn-resume">Resume</a></li>
+      <li><a href="../index.html#projects">All projects</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a href="../Collin_Quirke_Resume.pdf" target="_blank" class="btn-resume">Resume</a></li>
     </ul>
   </nav>
 
@@ -22,35 +74,37 @@
     <section id="project-hero">
       <div class="section-title">PROJECT // LRE-05</div>
       <div class="detail-hero">
-        <h1 class="hero-title">AEOS Liquid Engine</h1>
-        <p class="hero-subtitle">1 kN Nitrous Oxide / Ethanol — Sizing and Cooling Study</p>
-
+        <h1 class="hero-title">AEOS: Regeneratively Cooled Liquid Engine</h1>
+        <p class="hero-subtitle">1 kN nitrous oxide / ethanol engine, from sizing to hot fire</p>
         <div class="tech-tags">
-          <span class="tag">Liquid Propulsion</span>
-          <span class="tag">Heat Transfer</span>
-          <span class="tag">Python</span>
-          <span class="tag">MATLAB</span>
+          <span class="tag">Regenerative Cooling</span>
+          <span class="tag">Film Cooling</span>
           <span class="tag">NASA CEA</span>
           <span class="tag">RPA</span>
+          <span class="tag">Python</span>
+          <span class="tag">MATLAB</span>
+          <span class="tag">SolidWorks</span>
         </div>
-
-        <div class="detail-specs">
-          <div class="vital">
-            <span class="vital-label">Thrust</span>
-            <span class="vital-value">1 kN</span>
+        <div class="stat-strip">
+          <div class="stat">
+            <span class="stat-num">1 kN</span>
+            <span class="stat-label">thrust at 25 bar chamber pressure</span>
           </div>
-          <div class="vital">
-            <span class="vital-label">Chamber Pressure</span>
-            <span class="vital-value">25 bar</span>
+          <div class="stat">
+            <span class="stat-num">6.8 MW/m²</span>
+            <span class="stat-label">peak heat flux at the throat</span>
           </div>
-          <div class="vital">
-            <span class="vital-label">Cooling</span>
-            <span class="vital-value">36 Channels + Fuel Film</span>
+          <div class="stat">
+            <span class="stat-num">828 K</span>
+            <span class="stat-label">hottest wall, against a 1,000 K limit</span>
           </div>
-          <div class="vital">
-            <span class="vital-label">Status</span>
-            <span class="vital-value">Design Study</span>
+          <div class="stat">
+            <span class="stat-num">10 K</span>
+            <span class="stat-label">difference from RPA on wall temperature, no film</span>
           </div>
+        </div>
+        <div class="project-media hero-media">
+          <img src="../assets/aeos-chamber-section-cad.jpg" alt="Section view of the AEOS combustion chamber, throat and nozzle with the fuel inlet manifold" width="1500" height="1164" />
         </div>
       </div>
     </section>
@@ -58,48 +112,71 @@
     <section id="project-detail">
 
       <div class="detail-block">
-        <h2 class="role-title">Overview</h2>
-        <p class="card-description">
-          AEOS is a small-team project to design a fuel-cooled liquid rocket engine. I worked on sizing, combustion, and cooling. The aim of this phase is a design that closes on paper before anyone cuts metal, and it does not fully close yet.
-        </p>
+        <h2 class="role-title">The Goal</h2>
+        <p class="card-description">AEOS is a small-team project to design, manufacture, and hot fire our own liquid engine. That means the full system: thrust chamber, injector, feed system, controls, and test stand. I am responsible for engine sizing, combustion, and thermal analysis. We are in detailed design now, and hardware follows once the cooling closes with margin.</p>
       </div>
 
       <div class="detail-block">
-        <h2 class="role-title">Cooling Set the Mixture Ratio</h2>
-        <p class="card-description">
-          The first baseline used three parts oxidizer to one part fuel. At that ratio the wall would take in about 1.6 times the heat the fuel could absorb, and the hottest wall reached about 1,250 K against a 1,000 K limit.
-        </p>
-        <p class="card-description">
-          Running richer, at 1.9 to 1, gives a cooler flame and more fuel to carry heat away. The current design adds 36 cooling channels and sprays 7% of the fuel along the wall just ahead of the throat. The predicted hottest wall is now 828 K.
-        </p>
+        <h2 class="role-title">Where It Stands</h2>
+        <ul class="detail-list">
+          <li><b>Done:</b> cycle and chamber sizing, combustion study, cooling model, parametric chamber CAD.</li>
+          <li><b>Now:</b> closing the boiling margin, injector element and film-hole design, Ansys thermal-structural model of one channel.</li>
+          <li><b>Next:</b> feed system, valves, and remote fill, then chamber and injector manufacturing.</li>
+          <li><b>Test campaign:</b> hydrostatic proof, injector cold flow, then 3 to 5 static fires with increasing burn time, measuring thrust, chamber pressure, and coolant temperature rise.</li>
+        </ul>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Thermal Design</h2>
+        <p class="card-description">Ethanol enters at the nozzle exit and runs through 36 channels, 0.5 mm deep, before it reaches the injector. I wrote a one-dimensional model in Python that marches along the chamber and balances heat at every station. It uses the Bartz correlation on the gas side, conduction through a 0.6 mm Inconel 625 wall, the Gnielinski correlation in the channels, and the ribs as fins.</p>
+        <p class="card-description">Seven percent of the fuel is sprayed on the wall where the cone begins. While that film is liquid, almost no heat reaches the metal. After it dries out, the vapor still shields the throat and takes 107 K off the hottest point. The 260 K drop across the wall there still gives about 465 MPa of thermal stress, so wall life is part of the design.</p>
         <figure class="project-media">
-          <img src="../assets/aeos-wall.png" alt="Heat flux and wall temperature along the chamber" />
-          <figcaption>Heat flux and temperatures from injector to nozzle exit. The shaded band is where the fuel film is still liquid.</figcaption>
+          <img src="../assets/aeos-wall-temperature-heat-flux.png" alt="Heat flux, wall temperature and coolant temperature along the AEOS chamber" width="1600" height="1033" loading="lazy" />
+          <figcaption>Predicted heat flux and temperatures from injector to nozzle exit.</figcaption>
         </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">The Trade That Set the Mixture Ratio</h2>
+        <p class="card-description">The first baseline ran at an O/F of 3 for performance. At that ratio the walls would absorb 1.6 times the heat the fuel could carry before boiling. Going richer cools the flame and adds coolant, but below about 1.8 the chemistry becomes too slow to hold a flame at start-up.</p>
+        <p class="card-description">The design sits at 1.9. It gives up about 29 s of ideal specific impulse compared with O/F 3 to get a wall that survives.</p>
         <figure class="project-media">
-          <img src="../assets/aeos-section.png" alt="CAD section of the chamber showing the cooling channels" />
-          <figcaption>Chamber section with a 19.2 mm throat and a 54 mm outside diameter.</figcaption>
+          <img src="../assets/aeos-mixture-ratio-trade.png" alt="Hottest wall temperature and boiling margin against mixture ratio" width="1600" height="708" loading="lazy" />
+          <figcaption>Left: hottest wall with and without the fuel film. Right: critical heat flux divided by actual wall flux, from the NASA ethanol correlation.</figcaption>
         </figure>
       </div>
 
       <div class="detail-block">
-        <h2 class="role-title">Checks</h2>
-        <p class="card-description">
-          I compared the model with RPA, a separate engine design code. Without film cooling, the two agree within 10 K on wall temperature and within 4% on peak heat flux. With film cooling, RPA predicts a cooler wall than mine, so my film estimate is the more cautious one.
-        </p>
-        <p class="card-description">
-          Reviewing my own early hand calculations also turned up a wrong exponent in the throat-area formula. It had made the throat 17 mm instead of 19 mm.
-        </p>
+        <h2 class="role-title">Combustion and Chamber Length</h2>
+        <p class="card-description">I modeled droplet evaporation down the chamber to choose the characteristic length. With L* = 1.0 m, the fuel and oxidizer need to break into drops of about 100 µm or smaller to reach 95% c* efficiency. That gives the injector a clear requirement.</p>
+        <figure class="project-media">
+          <img src="../assets/aeos-cstar-efficiency-lstar.png" alt="Combustion efficiency against characteristic length for four droplet sizes" width="1600" height="800" loading="lazy" />
+        </figure>
       </div>
 
       <div class="detail-block">
-        <h2 class="role-title">What Is Still Open</h2>
-        <p class="card-description">
-          The margin against the fuel boiling on the channel wall is 0.92, and it must be above 1. The answer depends on the real heat load, which methods in the literature disagree on by about 40%.
-        </p>
-        <p class="card-description">
-          The next step is to measure that heat load. The injector and film holes are not designed yet.
-        </p>
+        <h2 class="role-title">How I Checked It</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <tr><th>Quantity</th><th>My model</th><th>RPA 2.3</th></tr>
+            <tr><td>Specific impulse with losses</td><td>172.7 s</td><td>175.4 s</td></tr>
+            <tr><td>Throat diameter</td><td>19.2 mm</td><td>19.1 mm</td></tr>
+            <tr><td>Peak heat flux, no film</td><td>8.6 MW/m²</td><td>8.3 MW/m²</td></tr>
+            <tr><td>Hottest wall, no film</td><td>935 K</td><td>925 K</td></tr>
+            <tr><td>Hottest wall, with film</td><td>828 K</td><td>733 K</td></tr>
+          </table>
+        </div>
+        <p class="card-description">The two tools agree without film cooling. With film, mine predicts the hotter wall, so it is the cautious one to design around. Rechecking my early hand calculations also turned up a wrong exponent in the choked-flow equation, which had made the throat 17 mm instead of 19 mm.</p>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">The Open Problem</h2>
+        <p class="card-description">The boiling margin is 0.92 and has to be above 1. If the wall flux passes the critical heat flux, vapor blankets the channel and the wall can burn through. Published gas-side correlations differ by about 40%, and that range covers both pass and fail. Measuring real heat flux early in testing matters more than refining the model further.</p>
+      </div>
+
+      <div class="next-links">
+        <span class="spec-label">Related</span>
+        <a href="heat-exchanger.html" class="project-link">Shell-and-tube heat exchanger</a> <a href="exodus.html" class="project-link">Exodus propulsion</a>
       </div>
 
     </section>

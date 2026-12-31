@@ -3,8 +3,60 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>L2 Certification Rocket | Collin Quirke</title>
+  <title>L2 Rocket Failure Analysis and Flight Computer | Collin Quirke</title>
+  <meta name="description" content="Root cause analysis and rebuild of a high-power rocket after a recovery failure, plus an RP2040 flight computer designed in KiCad to record the next flight." />
+  <meta name="author" content="Collin Quirke" />
+  <link rel="canonical" href="https://cquirke.github.io/projects/l2-cert.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Collin Quirke Engineering Portfolio" />
+  <meta property="og:title" content="L2 Rocket Failure Analysis and Flight Computer | Collin Quirke" />
+  <meta property="og:description" content="Root cause analysis and rebuild of a high-power rocket after a recovery failure, plus an RP2040 flight computer designed in KiCad to record the next flight." />
+  <meta property="og:url" content="https://cquirke.github.io/projects/l2-cert.html" />
+  <meta property="og:image" content="https://cquirke.github.io/assets/og-l2-cert.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" />
   <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "L2 Certification Rocket",
+      "description": "Root cause analysis and rebuild of a high-power rocket after a recovery failure, plus an RP2040 flight computer designed in KiCad to record the next flight.",
+      "image": "https://cquirke.github.io/assets/og-l2-cert.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Collin Quirke",
+        "url": "https://cquirke.github.io/"
+      },
+      "dateModified": "2026-12-31",
+      "mainEntityOfPage": "https://cquirke.github.io/projects/l2-cert.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Collin Quirke",
+          "item": "https://cquirke.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "L2 Certification Rocket",
+          "item": "https://cquirke.github.io/projects/l2-cert.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 
   <!-- Styles for the new components on this page only. Uses currentColor and
        translucent borders so it picks up your existing theme. Move into
@@ -94,11 +146,11 @@
 <body>
 
   <nav class="navbar">
-    <a href="../index.html#top" class="nav-brand">COLLIN QUIRKE</a>
+    <a href="../index.html" class="nav-brand">COLLIN QUIRKE</a>
     <ul class="nav-links">
-      <li><a href="../index.html#projects">&larr; Back to Projects</a></li>
-      <!-- Matches the homepage resume file. Change if your filename differs. -->
-      <li><a href="../Collin_Quirke_ResumeGITHUB.pdf" target="_blank" class="btn-resume">Resume</a></li>
+      <li><a href="../index.html#projects">All projects</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a href="../Collin_Quirke_Resume.pdf" target="_blank" class="btn-resume">Resume</a></li>
     </ul>
   </nav>
 
@@ -200,7 +252,7 @@
           <b>Level 2 — J425:</b> Flown to a planned 1013 m. Stability margin of 9%. The rocket coned near apogee — most likely a combination of reduced stability margin at low velocity and wind gusts at the top of the flight — and then suffered a deployment failure: the upper and lower airframes fully separated when a recovery knot came undone, compounded by zippering along the ripcord path. With no onboard electronics and a difficult recovery area, the rocket wasn't recovered until a week later, by which point exposure to rain had warped the aft airframe.
         </p>
         <figure class="project-media">
-          <img src="../assets/OpenRocket_Plot.png" alt="OpenRocket flight simulation of the L2 configuration" />
+          <img src="../assets/OpenRocket_Plot.png" alt="OpenRocket flight simulation of the L2 configuration" width="1521" height="786" loading="lazy" />
           <figcaption>
             OpenRocket simulation of the L2 (J425) flight. Shows the predicted flight characteristics and apogee used for planning and recovery.
           </figcaption>
@@ -265,7 +317,7 @@
           The aft airframe section is being replaced, with an additional coupler added lower in the airframe for structural margin against a repeat separation. The damaged section is being cut on a bandsaw. Before cutting, I measure the warp so there is a record of how far the tube deformed.
         </p>
         <figure class="project-media">
-          <img src="../assets/Airframe_Bandsaw.jpg" alt="Airframe rebuild in progress" />
+          <img src="../assets/Airframe_Bandsaw.jpg" alt="Airframe rebuild in progress" width="1024" height="768" loading="lazy" />
           <figcaption>
             Rebuild in progress: damaged aft airframe being replaced. Splicing in new 4 inch airframe with a coupler.
           </figcaption>
@@ -283,13 +335,13 @@
           <li><b>Deployment channels (later revision).</b> Add continuity-sensed pyro outputs only after the logger has passed repeated ground tests.</li>
         </ol>
         <figure class="project-media">
-          <img src="../assets/l2-fc-schematic.jpeg" alt="Flight computer schematic in KiCad" />
+          <img src="../assets/l2-fc-schematic.jpeg" alt="Flight computer schematic in KiCad" width="1364" height="964" loading="lazy" />
           <figcaption>
             First version: a barometer, accelerometer, and buzzer around a Raspberry Pi Pico.
           </figcaption>
         </figure>
         <figure class="project-media">
-          <img src="../assets/l2-fc-integrated.png" alt="3D render of the integrated flight computer board" />
+          <img src="../assets/l2-fc-integrated.png" alt="3D render of the integrated flight computer board" width="1273" height="819" loading="lazy" />
           <figcaption>
             Current version, revision C: the RP2040 processor, a BMP580 barometer, an LIS3DH accelerometer, 16 MB of log memory, and USB-C charging on one board. A pull-pin switch keeps it off until it is on the pad. KiCad render; not yet built.
           </figcaption>
@@ -357,6 +409,11 @@
             <span>Re-flight, with measured data overlaid on the OpenRocket prediction.</span>
           </li>
         </ul>
+      </div>
+
+      <div class="next-links">
+        <span class="spec-label">Related</span>
+        <a href="propsuite.html" class="project-link">PropSuite</a> <a href="more-projects.html" class="project-link">More projects</a>
       </div>
 
     </section>

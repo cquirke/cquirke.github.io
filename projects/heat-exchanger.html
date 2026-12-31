@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shell-and-Tube Heat Exchanger Design | Collin Quirke</title>
+  <meta name="description" content="Design of a 2.9 MW counterflow shell-and-tube heat exchanger using effectiveness-NTU, LMTD, a MATLAB design sweep, SolidWorks and ANSYS Fluent." />
+  <meta name="author" content="Collin Quirke" />
+  <link rel="canonical" href="https://cquirke.github.io/projects/heat-exchanger.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Collin Quirke Engineering Portfolio" />
+  <meta property="og:title" content="Shell-and-Tube Heat Exchanger Design | Collin Quirke" />
+  <meta property="og:description" content="Design of a 2.9 MW counterflow shell-and-tube heat exchanger using effectiveness-NTU, LMTD, a MATLAB design sweep, SolidWorks and ANSYS Fluent." />
+  <meta property="og:url" content="https://cquirke.github.io/projects/heat-exchanger.html" />
+  <meta property="og:image" content="https://cquirke.github.io/assets/og-heat-exchanger.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "2.9 MW Shell-and-Tube Heat Exchanger",
+      "description": "Design of a 2.9 MW counterflow shell-and-tube heat exchanger using effectiveness-NTU, LMTD, a MATLAB design sweep, SolidWorks and ANSYS Fluent.",
+      "image": "https://cquirke.github.io/assets/og-heat-exchanger.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Collin Quirke",
+        "url": "https://cquirke.github.io/"
+      },
+      "dateModified": "2026-12-31",
+      "mainEntityOfPage": "https://cquirke.github.io/projects/heat-exchanger.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Collin Quirke",
+          "item": "https://cquirke.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "2.9 MW Shell-and-Tube Heat Exchanger",
+          "item": "https://cquirke.github.io/projects/heat-exchanger.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="../index.html" class="nav-brand">COLLIN QUIRKE</a>
+    <ul class="nav-links">
+      <li><a href="../index.html#projects">All projects</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a href="../Collin_Quirke_Resume.pdf" target="_blank" class="btn-resume">Resume</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <section id="project-hero">
+      <div class="section-title">PROJECT // HX-01</div>
+      <div class="detail-hero">
+        <h1 class="hero-title">2.9 MW Shell-and-Tube Heat Exchanger</h1>
+        <p class="hero-subtitle">Counterflow water-to-water design: MATLAB sizing, SolidWorks, ANSYS Fluent</p>
+        <div class="tech-tags">
+          <span class="tag">Heat Transfer</span>
+          <span class="tag">Effectiveness-NTU</span>
+          <span class="tag">LMTD</span>
+          <span class="tag">MATLAB</span>
+          <span class="tag">ANSYS Fluent</span>
+          <span class="tag">SolidWorks</span>
+        </div>
+        <div class="stat-strip">
+          <div class="stat">
+            <span class="stat-num">2.93 MW</span>
+            <span class="stat-label">heat duty</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">949 W/m²K</span>
+            <span class="stat-label">overall coefficient with fouling</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">173 tubes</span>
+            <span class="stat-label">Type L copper, 8.4 m long</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">61 W</span>
+            <span class="stat-label">total ideal pumping power</span>
+          </div>
+        </div>
+        <div class="project-media hero-media">
+          <img src="../assets/shell-and-tube-heat-exchanger-cad.jpg" alt="Cut end of the shell-and-tube heat exchanger showing 173 copper tubes and the shell nozzle" width="1500" height="1279" />
+        </div>
+      </div>
+    </section>
+
+    <section id="project-detail">
+
+      <div class="detail-block">
+        <h2 class="role-title">The Goal</h2>
+        <p class="card-description">Heat 27 kg/s of water from 34 to 60 °C using 28 kg/s of water at 90 °C, in one shell pass and one tube pass. The overall coefficient had to fall between 850 and 1,700 W/m²K, and the length between 1 and 10 m. I did this with Joseph Bailey for ENGR 360, Heat Transfer.</p>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Sizing</h2>
+        <p class="card-description">The effectiveness-NTU method set the requirement: ε = 0.464, NTU = 0.852, and UA = 96.2 kW/K. Parallel flow would have needed 44% more area, so the design is counterflow.</p>
+        <p class="card-description">We then swept tube count and pitch in MATLAB. Fewer tubes run faster and transfer heat better, but the bundle gets too long. More tubes shorten it and lose the coefficient. Only three combinations met both limits, and 173 tubes at a pitch ratio of 1.25 had the most margin.</p>
+        <figure class="project-media">
+          <img src="../assets/heat-exchanger-design-sweep.png" alt="Overall coefficient and required length against number of tubes for three pitch ratios" width="1600" height="708" loading="lazy" />
+          <figcaption>The star marks the selected design. Shaded bands are the client's limits.</figcaption>
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">What Limits It</h2>
+        <p class="card-description">Shell-side convection is the largest resistance, followed by tube-side convection. Fouling adds up to 31%, which is why it belongs in the design and not in a footnote. The copper wall is negligible, so the tube metal can be chosen for strength or cost with a modest penalty. Baffles are the upgrade to make first, because they act on the largest resistance.</p>
+        <figure class="project-media">
+          <img src="../assets/heat-exchanger-thermal-resistance.png" alt="Bar chart of thermal resistance by source" width="1600" height="600" loading="lazy" />
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Results</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <tr><th>Quantity</th><th>Tube side (hot)</th><th>Shell side (cold)</th></tr>
+            <tr><td>Reynolds number</td><td>28,541</td><td>13,998</td></tr>
+            <tr><td>Convection coefficient</td><td>3,616 W/m²K</td><td>2,384 W/m²K</td></tr>
+            <tr><td>Mean velocity</td><td>0.53 m/s</td><td>0.37 m/s</td></tr>
+            <tr><td>Pressure drop</td><td>1.39 kPa</td><td>0.77 kPa</td></tr>
+            <tr><td>Outlet temperature</td><td>65.0 °C</td><td>60.0 °C</td></tr>
+          </table>
+        </div>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Checking It with CFD</h2>
+        <p class="card-description">The log mean temperature difference method gives the same 2.934 MW. We also built two Fluent models with the SST k-ω turbulence model. A single equivalent pipe closed its energy balance within 1.2% and came within 20% of the hand calculation on heat rate.</p>
+        <p class="card-description">The second model, one real tube at 1.74 million cells, still had a 20% imbalance between hot and cold streams after 200 iterations. It shows the right temperature pattern, but I do not use its numbers. The next step would be more iterations, matched inlet flow, and a mesh study.</p>
+        <figure class="project-media">
+          <img src="../assets/heat-exchanger-fluent-temperature.png" alt="Fluent temperature contour along a single tube and its annulus" width="1600" height="387" loading="lazy" />
+          <figcaption>Single-tube Fluent model, temperature on the mid-plane. Hot water flows left to right and cold water right to left.</figcaption>
+        </figure>
+      </div>
+
+      <div class="next-links">
+        <span class="spec-label">Related</span>
+        <a href="stirling-engine.html" class="project-link">Stirling engine car</a> <a href="aeos.html" class="project-link">AEOS cooling</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Collin Quirke.</span>
+    <span>Built in GitHub from scratch.</span>
+  </footer>
+
+</body>
+</html>
