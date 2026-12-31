@@ -155,8 +155,8 @@
             <span class="stat-label">Custom flight computer in design</span>
           </div>
           <div class="stat">
-            <span class="stat-num">6 weeks</span>
-            <span class="stat-label">Target to re-flight</span>
+            <span class="stat-num">Next</span>
+            <span class="stat-label">Order the board, then bench and ground tests</span>
           </div>
         </div>
 
@@ -177,7 +177,7 @@
       <div class="detail-block">
         <h2 class="role-title">Overview</h2>
         <p class="card-description">
-          Built and flew a 4 inch diameter Blue Tube airframe rocket to certify both Level 1 and Level 2 with Tripoli, clearing the way to mix propellant and assemble the team's M2500 competition motor. The build used a 36" main parachute on a chute-release and ripcord dual-deploy setup, with no onboard avionics.
+          Built and flew a 4 inch diameter Blue Tube airframe rocket with the goal of certifying Level 1 and then Level 2 with Tripoli. The build used a 36" main parachute on a chute-release and ripcord dual-deploy setup, with no onboard avionics.
         </p>
         <p class="card-description">
           The L2 flight did not recover cleanly, and having no electronics meant I had no data to explain why. This page documents what failed, why, and how I am fixing it: a structural rebuild, a ground-test campaign, and a custom flight computer so the re-flight produces measured data instead of guesses.
@@ -202,7 +202,7 @@
         <figure class="project-media">
           <img src="../assets/OpenRocket_Plot.png" alt="OpenRocket flight simulation of the L2 configuration" />
           <figcaption>
-            OpenRocket simulation of the L2 (J425) flight. Shows the predicted flight charecteristics and apogee used for planning and recovery. 
+            OpenRocket simulation of the L2 (J425) flight. Shows the predicted flight characteristics and apogee used for planning and recovery.
           </figcaption>
         </figure>
       </div>
@@ -267,7 +267,7 @@
         <figure class="project-media">
           <img src="../assets/Airframe_Bandsaw.jpg" alt="Airframe rebuild in progress" />
           <figcaption>
-            Rebuild in progress: damaged aft airframe being replaced. Splcing in new 4 inch airframe with a coupler.
+            Rebuild in progress: damaged aft airframe being replaced. Splicing in new 4 inch airframe with a coupler.
           </figcaption>
         </figure>
       </div>
@@ -279,22 +279,25 @@
         </p>
         <ol class="phase-list">
           <li><b>Breadboard prototype.</b> Dev board, barometer, IMU, and flash or SD logging. Goal: logged altitude data plotted from a real test.</li>
-          <li><b>Custom flight computer (data logger only).</b> The same circuit moved into KiCad, fabricated, and bring-up tested. A commercial altimeter or the existing setup stays primary for deployment.</li>
+          <li><b>Custom flight computer (data logger only).</b> The circuit moved onto one board in KiCad, then fabricated and bring-up tested. The layout is done; the board has not been ordered yet. A commercial altimeter or the existing setup stays primary for deployment.</li>
           <li><b>Deployment channels (later revision).</b> Add continuity-sensed pyro outputs only after the logger has passed repeated ground tests.</li>
         </ol>
         <figure class="project-media">
-          <!-- Replace with your own screenshot, e.g. ../assets/l2-fc-schematic.png -->
           <img src="../assets/l2-fc-schematic.jpeg" alt="Flight computer schematic in KiCad" />
           <figcaption>
-            Flight computer schematic and board layout; fitted with barometer, accelerometer/gyroscope, and a buzzer on a RasberryPi Pico.
+            First version: a barometer, accelerometer, and buzzer around a Raspberry Pi Pico.
+          </figcaption>
+        </figure>
+        <figure class="project-media">
+          <img src="../assets/l2-fc-integrated.png" alt="3D render of the integrated flight computer board" />
+          <figcaption>
+            Current version, revision C: the RP2040 processor, a BMP580 barometer, an LIS3DH accelerometer, 16 MB of log memory, and USB-C charging on one board. A pull-pin switch keeps it off until it is on the pad. KiCad render; not yet built.
           </figcaption>
         </figure>
       </div>
 
       <div class="detail-block" id="testing">
         <h2 class="role-title">Verification Plan</h2>
-        <p class="card-description">
-        </p>
         <ul class="test-list">
           <li><b>Recovery hardware:</b> pull-test knots and attachment points to failure and compare against the opening-shock load estimated for the 36" main.</li>
           <li><b>Ejection charges:</b> size the charge from airframe volume and a pressure calculation, then ground-test the separation.</li>
@@ -315,7 +318,7 @@
 
       <div class="detail-block" id="progress">
         <h2 class="role-title">Progress Log</h2>
-        <!-- Replace the date placeholders as you go. Delete "pending" class when done. -->
+        <!-- Keep pending items until the corresponding test or build is complete. -->
         <ul class="progress-log">
           <li>
             <span class="log-date">Done</span>
@@ -329,24 +332,28 @@
             <span class="log-date">Done</span>
             <span>Root cause analysis written; rebuild started with a replacement aft section and added lower coupler.</span>
           </li>
-          <li class="log-date">
+          <li>
             <span class="log-date">Done</span>
             <span>Warped section measured and cut on the bandsaw.</span>
           </li>
+          <li>
+            <span class="log-date">Nov 2026</span>
+            <span>Integrated flight computer board laid out in KiCad.</span>
+          </li>
           <li class="pending">
-            <span class="log-date">Early November</span>
+            <span class="log-date">Planned</span>
             <span>Breadboard flight computer logging altitude data.</span>
           </li>
           <li class="pending">
-            <span class="log-date">Early November</span>
+            <span class="log-date">Planned</span>
             <span>Flight computer PCB ordered, received, and tested.</span>
           </li>
           <li class="pending">
-            <span class="log-date">Early November</span>
+            <span class="log-date">Planned</span>
             <span>Ground tests complete: knot pull test, ejection test, bench test.</span>
           </li>
           <li class="pending">
-            <span class="log-date">November 14th</span>
+            <span class="log-date">Planned</span>
             <span>Re-flight, with measured data overlaid on the OpenRocket prediction.</span>
           </li>
         </ul>
@@ -358,7 +365,7 @@
 
   <footer>
     <span>Collin Quirke.</span>
-    <span>Built in Github from scratch.</span>
+    <span>Built in GitHub from scratch.</span>
   </footer>
 
 </body>

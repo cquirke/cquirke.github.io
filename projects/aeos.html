@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sizing and regenerative cooling study of a 1 kN nitrous oxide and ethanol rocket engine." />
+  <title>AEOS Liquid Engine | Collin Quirke</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="../index.html#top" class="nav-brand">COLLIN QUIRKE</a>
+    <ul class="nav-links">
+      <li><a href="../index.html#projects">&larr; Back to Projects</a></li>
+      <li><a href="../Collin_Quirke_ResumeGITHUB.pdf" target="_blank" class="btn-resume">Resume</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <section id="project-hero">
+      <div class="section-title">PROJECT // LRE-05</div>
+      <div class="detail-hero">
+        <h1 class="hero-title">AEOS Liquid Engine</h1>
+        <p class="hero-subtitle">1 kN Nitrous Oxide / Ethanol — Sizing and Cooling Study</p>
+
+        <div class="tech-tags">
+          <span class="tag">Liquid Propulsion</span>
+          <span class="tag">Heat Transfer</span>
+          <span class="tag">Python</span>
+          <span class="tag">MATLAB</span>
+          <span class="tag">NASA CEA</span>
+          <span class="tag">RPA</span>
+        </div>
+
+        <div class="detail-specs">
+          <div class="vital">
+            <span class="vital-label">Thrust</span>
+            <span class="vital-value">1 kN</span>
+          </div>
+          <div class="vital">
+            <span class="vital-label">Chamber Pressure</span>
+            <span class="vital-value">25 bar</span>
+          </div>
+          <div class="vital">
+            <span class="vital-label">Cooling</span>
+            <span class="vital-value">36 Channels + Fuel Film</span>
+          </div>
+          <div class="vital">
+            <span class="vital-label">Status</span>
+            <span class="vital-value">Design Study</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="project-detail">
+
+      <div class="detail-block">
+        <h2 class="role-title">Overview</h2>
+        <p class="card-description">
+          AEOS is a small-team project to design a fuel-cooled liquid rocket engine. I worked on sizing, combustion, and cooling. The aim of this phase is a design that closes on paper before anyone cuts metal, and it does not fully close yet.
+        </p>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Cooling Set the Mixture Ratio</h2>
+        <p class="card-description">
+          The first baseline used three parts oxidizer to one part fuel. At that ratio the wall would take in about 1.6 times the heat the fuel could absorb, and the hottest wall reached about 1,250 K against a 1,000 K limit.
+        </p>
+        <p class="card-description">
+          Running richer, at 1.9 to 1, gives a cooler flame and more fuel to carry heat away. The current design adds 36 cooling channels and sprays 7% of the fuel along the wall just ahead of the throat. The predicted hottest wall is now 828 K.
+        </p>
+        <figure class="project-media">
+          <img src="../assets/aeos-wall.png" alt="Heat flux and wall temperature along the chamber" />
+          <figcaption>Heat flux and temperatures from injector to nozzle exit. The shaded band is where the fuel film is still liquid.</figcaption>
+        </figure>
+        <figure class="project-media">
+          <img src="../assets/aeos-section.png" alt="CAD section of the chamber showing the cooling channels" />
+          <figcaption>Chamber section with a 19.2 mm throat and a 54 mm outside diameter.</figcaption>
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Checks</h2>
+        <p class="card-description">
+          I compared the model with RPA, a separate engine design code. Without film cooling, the two agree within 10 K on wall temperature and within 4% on peak heat flux. With film cooling, RPA predicts a cooler wall than mine, so my film estimate is the more cautious one.
+        </p>
+        <p class="card-description">
+          Reviewing my own early hand calculations also turned up a wrong exponent in the throat-area formula. It had made the throat 17 mm instead of 19 mm.
+        </p>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">What Is Still Open</h2>
+        <p class="card-description">
+          The margin against the fuel boiling on the channel wall is 0.92, and it must be above 1. The answer depends on the real heat load, which methods in the literature disagree on by about 40%.
+        </p>
+        <p class="card-description">
+          The next step is to measure that heat load. The injector and film holes are not designed yet.
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Collin Quirke.</span>
+    <span>Built in GitHub from scratch.</span>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Wind tunnel, heat exchanger and Stirling engine projects by Collin Quirke, Liberty University." />
+  <title>Class Projects | Collin Quirke</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="../index.html#top" class="nav-brand">COLLIN QUIRKE</a>
+    <ul class="nav-links">
+      <li><a href="../index.html#projects">&larr; Back to Projects</a></li>
+      <li><a href="../Collin_Quirke_ResumeGITHUB.pdf" target="_blank" class="btn-resume">Resume</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <section id="project-hero">
+      <div class="section-title">PROJECT // CLASS-04</div>
+      <div class="detail-hero">
+        <h1 class="hero-title">Class Projects</h1>
+        <p class="hero-subtitle">Predict, Build, Measure, Explain the Gap</p>
+
+        <div class="tech-tags">
+          <span class="tag">Fluid Mechanics</span>
+          <span class="tag">Heat Transfer</span>
+          <span class="tag">Thermodynamics</span>
+          <span class="tag">MATLAB</span>
+          <span class="tag">ANSYS Fluent</span>
+          <span class="tag">SolidWorks</span>
+        </div>
+
+        <div class="detail-specs">
+          <div class="vital">
+            <span class="vital-label">Term</span>
+            <span class="vital-value">Fall 2026</span>
+          </div>
+          <div class="vital">
+            <span class="vital-label">School</span>
+            <span class="vital-value">Liberty University</span>
+          </div>
+          <div class="vital">
+            <span class="vital-label">Format</span>
+            <span class="vital-value">Team Projects</span>
+          </div>
+          <div class="vital">
+            <span class="vital-label">Tests</span>
+            <span class="vital-value">Wind Tunnel, Stirling Car</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="project-detail">
+
+      <div class="detail-block">
+        <h2 class="role-title">Tabletop Wind Tunnel (ENGR 315)</h2>
+        <p class="card-description">
+          With Trent Kauffman and Layla Zehr. We designed and built a cardboard wind tunnel with a 9 x 9 in test section to measure the forces on a 1:19 scale cow.
+        </p>
+        <p class="card-description">
+          We predicted 6.44 m/s and measured 3.72 m/s. The outlet jet filled only half of the exit, which points to flow separation in the 20&deg; expansion, and the fan gave less pressure than we had assumed. The scale also showed far more lift than the cow could make. We traced that to suction on the underside of the scale plate.
+        </p>
+        <p class="card-description">
+          Next time I would measure the fan curve first and use a 7 to 10&deg; expansion.
+        </p>
+        <figure class="project-media">
+          <img src="../assets/wind-tunnel.jpg" alt="Scale model cow on a balance inside the wind tunnel test section" />
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Shell-and-Tube Heat Exchanger (ENGR 360)</h2>
+        <p class="card-description">
+          With Joseph Bailey. We sized a counterflow exchanger to heat 27 kg/s of water from 34 to 60 &deg;C. MATLAB swept tube count and spacing, and we chose 173 copper tubes, 8.4 m long, for 2.93 MW.
+        </p>
+        <p class="card-description">
+          Two hand methods, effectiveness-NTU and log mean temperature difference, give the same heat rate. A simplified Fluent model with one equivalent pipe came within 20% of the hand calculation. Our single-tube Fluent model had not fully converged, so we did not rely on it.
+        </p>
+        <figure class="project-media">
+          <img src="../assets/heat-exchanger-tubes.png" alt="Cross-section of 173 tubes arranged in seven rings inside the shell" />
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Stirling Engine Car (ENGR 385)</h2>
+        <p class="card-description">
+          With Silas Frede and Owen Seipp. We mounted a small Stirling engine on a 3D-printed chassis with a 1:3 belt drive and studied how to cool its cold end.
+        </p>
+        <p class="card-description">
+          We measured 253 W of burner heat, about 900 rpm with no load, and a rolling resistance of 0.020 from five roll-out tests. Our model predicts that a cooling shroud only helps when moving air is forced through it.
+        </p>
+        <figure class="project-media">
+          <img src="../assets/stirling-car.jpg" alt="Stirling engine car with a 3D-printed chassis and belt drive" />
+        </figure>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Collin Quirke.</span>
+    <span>Built in GitHub from scratch.</span>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Motor performance modeling and post-flight review for Liberty University's IREC 2026 rocket." />
+  <title>Project Omega | Collin Quirke</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="../index.html#top" class="nav-brand">COLLIN QUIRKE</a>
+    <ul class="nav-links">
+      <li><a href="../index.html#projects">&larr; Back to Projects</a></li>
+      <li><a href="../Collin_Quirke_ResumeGITHUB.pdf" target="_blank" class="btn-resume">Resume</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <section id="project-hero">
+      <div class="section-title">PROJECT // IREC-07</div>
+      <div class="detail-hero">
+        <h1 class="hero-title">Project Omega</h1>
+        <p class="hero-subtitle">Motor Modeling and Post-Flight Review for IREC 2026</p>
+
+        <div class="tech-tags">
+          <span class="tag">Internal Ballistics</span>
+          <span class="tag">MATLAB</span>
+          <span class="tag">Flight Test</span>
+          <span class="tag">Failure Analysis</span>
+        </div>
+
+        <div class="detail-specs">
+          <div class="vital">
+            <span class="vital-label">Role</span>
+            <span class="vital-value">Senior Casing Engineer</span>
+          </div>
+          <div class="vital">
+            <span class="vital-label">Motor</span>
+            <span class="vital-value">AeroTech M1845, 98mm</span>
+          </div>
+          <div class="vital">
+            <span class="vital-label">Altitude</span>
+            <span class="vital-value">9,191 ft of 10,000 ft</span>
+          </div>
+          <div class="vital">
+            <span class="vital-label">Team Result</span>
+            <span class="vital-value">18th at IREC 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="project-detail">
+
+      <div class="detail-block">
+        <h2 class="role-title">Overview</h2>
+        <p class="card-description">
+          Omega was Liberty Rocketry's entry in the 10,000 ft commercial-motor category at the 2026 International Rocket Engineering Competition. I wrote the motor model behind our extended abstract and the motor review after the competition flight.
+        </p>
+        <figure class="project-media">
+          <img src="../assets/IREC_judges.JPG" alt="Liberty Rocketry team members talking with judges at IREC 2026" />
+        </figure>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Motor Model</h2>
+        <p class="card-description">
+          I wrote a time-stepping simulation in MATLAB that tracks chamber pressure as the propellant burns back, with losses for nozzle angle and heat. It matched the manufacturer's peak thrust within 1% but read total impulse about 9% high.
+        </p>
+        <p class="card-description">
+          I later compared it with openMotor, an open-source solver, and found the sources of the difference. They included an efficiency applied twice and the way I counted the burning end faces. My current MATLAB solver follows the openMotor method.
+        </p>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Flight and Review</h2>
+        <p class="card-description">
+          The full-scale test in April reached 10,081 ft. The competition flight on June 17 reached 9,191 ft, in 104 &deg;F heat and 23 mph wind after about an hour and a half on the rail.
+        </p>
+        <p class="card-description">
+          I took the motor apart afterward. The forward O-ring was twisted and worn, and the liner had blistered. The case was on its ninth firing. I rated hardware wear as the most likely contributor and launch conditions as the next. The evidence does not prove a single cause.
+        </p>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">What I Took Forward</h2>
+        <p class="card-description">
+          Simulate the conditions on the day, not only the nominal ones. Track how many times each case has fired. Record as-built propellant mass and temperature so the next flight can be compared fairly with its prediction.
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Collin Quirke.</span>
+    <span>Built in GitHub from scratch.</span>
+  </footer>
+
+</body>
+</html>

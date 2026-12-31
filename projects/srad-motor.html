@@ -12,7 +12,7 @@
     <a href="../index.html#top" class="nav-brand">COLLIN QUIRKE</a>
     <ul class="nav-links">
       <li><a href="../index.html#projects">&larr; Back to Projects</a></li>
-      <li><a href="../resume.pdf" target="_blank" class="btn-resume">Resume</a></li>
+      <li><a href="../Collin_Quirke_ResumeGITHUB.pdf" target="_blank" class="btn-resume">Resume</a></li>
     </ul>
   </nav>
 
@@ -22,7 +22,7 @@
       <div class="section-title">PROJECT // SRM-01</div>
       <div class="detail-hero">
         <h1 class="hero-title">SRAD H-Class Solid Rocket Motor</h1>
-        <p class="hero-subtitle">38mm RNX-71 — Design Through Manufacturing</p>
+        <p class="hero-subtitle">38mm SRM V1b — Design, Analysis, and Test Preparation</p>
 
         <div class="tech-tags">
           <span class="tag">Propulsion</span>
@@ -35,7 +35,7 @@
         <div class="detail-specs">
           <div class="vital">
             <span class="vital-label">Class</span>
-            <span class="vital-value">38mm H-Class / 500 psi</span>
+            <span class="vital-value">38mm H-Class / 300 psi peak</span>
           </div>
           <div class="vital">
             <span class="vital-label">Nozzle</span>
@@ -43,36 +43,36 @@
           </div>
           <div class="vital">
             <span class="vital-label">Analysis</span>
-            <span class="vital-value">MATLAB / ANSYS / BURNSIM</span>
+            <span class="vital-value">Hand calcs / BurnSim / ANSYS</span>
           </div>
           <div class="vital">
             <span class="vital-label">Status</span>
-            <span class="vital-value">Paused — Resumed Independently</span>
+            <span class="vital-value">Designed — Not Yet Fired</span>
           </div>
         </div>
       </div>
     </section>
 
-    <main class="container">
+    <section id="project-detail">
 
       <div class="detail-block">
         <h2 class="role-title">Overview</h2>
         <p class="card-description">
-          This was Liberty Rocketry's first attempt at a fully student-researched-and-developed motor. I led the project end-to-end (design, analysis, and the start of manufacturing) before it was paused by the university. Development continues independently.
+          This was Liberty Rocketry's first attempt at a fully student-researched-and-developed motor. I led the project end-to-end (design, analysis, and the start of manufacturing) before it was paused by the university. I have continued it independently as SRM V1b, a lower-pressure design at 300 psi peak. The numbers on this page are for V1b, and they are predictions: the motor has not been fired.
         </p>
       </div>
 
       <div class="detail-block">
-        <h2 class="role-title">Why RNX-71</h2>
+        <h2 class="role-title">Why It Started with RNX-71</h2>
         <p class="card-description">
-          As a first SRAD engine, minimizing risk while proving out the full design-to-manufacture pipeline mattered more than performance. RNX-71 is inexpensive, low-power, and low-consequence, making it well suited for validating process and procedure, including navigating the university's safety approval, before scaling up.
+          As a first SRAD engine, minimizing risk while proving out the full design-to-manufacture pipeline mattered more than performance. RNX-71 is inexpensive, low-power, and low-consequence, making it well suited for validating process and procedure, including navigating the university's safety approval, before scaling up. V1b moved to KNSB, a sugar-based propellant that keeps the same low-power, low-cost approach.
         </p>
       </div>
 
       <div class="detail-block">
         <h2 class="role-title">Process</h2>
         <p class="card-description">
-          Starting from the target scope (38mm, H-class, 500 psi chamber pressure), I worked outward:<br>
+          Starting from the team's original scope (38mm, H-class, 500 psi chamber pressure), I worked outward:<br>
           1. From performance goals and propellant characteristics, the team calculated rough geometries and motor characteristics.<br>
           2. I created a decision matrix in MATLAB based on step 1.<br>
           3. I worked with a peer to finalize propellant composition and the necessary thermodynamic and burn-rate properties.<br>
@@ -105,25 +105,27 @@
           <br>
           The forward closure is made of 6061 aluminum, with a phenolic disk protecting it during combustion. It is designed with two O-rings: one that seals gases from going behind the nozzle liner and another for redundancy.<br>
           <br>
-          The insulation liner is an off-the-shelf phenolic liner from Aerotech, chosen for simplicity and trade-off advantages.<br>
+          The insulation liner is wound paper, sized to the grains and sealed at the forward closure.<br>
           <br>
           Materials were chosen based on their physical characteristics and considered for ease of manufacturing. Although graphite is typical, it was not chosen due to manufacturing cost. Factors that allowed us to make this decision included the conservative chamber pressure and the design of the phenolic insert for single use.<br>
         </p>
         <div class="project-media">
-          <img src="../assets/SV_SRM_V1b.png" alt="Nozzle CAD model" />
+          <img src="../assets/srm-v1b-section.png" alt="Section view of the SRM V1b motor: forward closure, three grains, nozzle and carrier" />
         </div>
 
         <h2 class="role-title">Motor Performance</h2>
         <p class="card-description">
           The final design led to:<br>
-          - Impulse = 274 N-s (this is 71% of the H-class)<br>
+          - Impulse = 274 N-s (H-class runs from 160 to 320 N-s)<br>
           - Specific impulse = 121 s<br>
           - Burn time = 1.19 s<br>
           - Average thrust = 230 N (peak = 321.8 N)<br>
-          Considerations: Given solid rocket motors of comparable size and high-power propellant, this is a very well-performing engine. The goal was to model the best performance for the given restrictions: 500 psi and G less than or equal to 1.8.<br>
+          A separate step-by-step hand calculation gives 271 N-s and a peak pressure of 2.12 MPa, within 3% of BurnSim. Both use the same burn-rate data, so the real check is still a test.<br>
+          <br>
+          The case has a predicted margin of 12 on yield at peak pressure, and the proof test is set at 1.5 times peak.<br>
           <br>
           <b>Comparison: BurnSim 4.0 and OpenMotor</b><br>
-          More weight was given to the results from BurnSim because its physics solver is more accurate and refined. Additionally, BurnSim allows more variability in timestep and erosive burning. The Lenoir-Robillard erosive-burn model was used for this motor because of its accuracy with low-power, small motors. OpenMotor was used to confirm results and assess sensitivity.
+          More weight was given to the results from BurnSim because it includes erosive burning and gives more control over the timestep. The Lenoir-Robillard erosive-burn model was used for this motor because of its accuracy with low-power, small motors. OpenMotor was used to confirm results and assess sensitivity.
         </p>
         <div class="project-media">
           <img src="../assets/Thrust.Kn_BurnSim_SRM_V1b.png" alt="Thrust and Kn versus time" />
@@ -134,11 +136,36 @@
       </div>
 
       <div class="detail-block">
+        <h2 class="role-title">What the Analysis Changed</h2>
+        <p class="card-description">
+          I studied a low-cost nozzle made from wound paper and epoxy, with a thin 0.35 mm ring meant to break and relieve pressure if the motor over-pressurized. My hand calculation gave it 4.7 times margin at peak pressure, but it treated the ring as cold.<br>
+          <br>
+          Fluent and Mechanical runs with heating and charring told a different story. The ring becomes too weak for normal chamber pressure 0.2 to 0.6 s into a 1.19 s burn. I stopped that design. A 0.50 mm ring behind a silicone-filled slot is predicted to hold at least 2.1 times chamber pressure, and it has to pass water and torch tests before any firing.
+        </p>
+        <div class="project-media">
+          <img src="../assets/nozzle-break-away.png" alt="Pressure needed to break the ring falling below chamber pressure between 0.2 and 0.6 seconds" />
+        </div>
+      </div>
+
+      <div class="detail-block">
+        <h2 class="role-title">Test Stand &amp; Data Acquisition</h2>
+        <p class="card-description">
+          The motor stands nozzle-up on a floating plate carried only by two 100 kg load cells, so friction in the guides stays out of the thrust reading. A Raspberry Pi Pico W logs thrust at 1 kHz, along with chamber pressure and two thermocouples, to an SD card with a flash backup. The board only records. It has no firing output, so a software fault cannot ignite the motor. The stand and electronics are designed but not yet built.
+        </p>
+        <div class="project-media">
+          <img src="../assets/test-stand-v2.png" alt="Vertical test stand assembly in SOLIDWORKS" style="max-width: 420px; margin: 0 auto;" />
+        </div>
+        <div class="project-media">
+          <img src="../assets/hotfire-daq-schematic.png" alt="Breadboard schematic of the data acquisition system" />
+        </div>
+      </div>
+
+      <div class="detail-block">
         <h2 class="role-title">Status</h2>
         <p class="card-description">
-          The design was modeled in BurnSim and cross-compared with OpenMotor.<br>
+          Complete: CAD, drawings, hand calculations, a factor-of-safety summary, grain tooling, and the test stand and DAQ designs.<br>
           <br>
-          I am currently analyzing thermal stresses and modeling fluid dynamics in ANSYS. Next: submit the purchase order.
+          Next: water-pressure tests of the nozzle and a proof test of the case. Whether to fire depends on those results.
         </p>
       </div>
 
