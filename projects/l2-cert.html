@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>L2 Rocket Failure Analysis and Flight Computer | Collin Quirke</title>
-  <meta name="description" content="Root cause analysis and rebuild of a high-power rocket after a recovery failure, plus an RP2040 flight computer designed in KiCad to record the next flight." />
+  <meta name="description" content="Root cause analysis and rebuild of a high-power rocket after a recovery failure, with a SolidWorks avionics bay and an RP2040 flight computer to record the next flight." />
   <meta name="author" content="Collin Quirke" />
   <link rel="canonical" href="https://cquirke.github.io/projects/l2-cert.html" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Collin Quirke Engineering Portfolio" />
   <meta property="og:title" content="L2 Rocket Failure Analysis and Flight Computer | Collin Quirke" />
-  <meta property="og:description" content="Root cause analysis and rebuild of a high-power rocket after a recovery failure, plus an RP2040 flight computer designed in KiCad to record the next flight." />
+  <meta property="og:description" content="Root cause analysis and rebuild of a high-power rocket after a recovery failure, with a SolidWorks avionics bay and an RP2040 flight computer to record the next flight." />
   <meta property="og:url" content="https://cquirke.github.io/projects/l2-cert.html" />
   <meta property="og:image" content="https://cquirke.github.io/assets/og-l2-cert.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -27,7 +27,7 @@
     {
       "@type": "Article",
       "headline": "L2 Certification Rocket",
-      "description": "Root cause analysis and rebuild of a high-power rocket after a recovery failure, plus an RP2040 flight computer designed in KiCad to record the next flight.",
+      "description": "Root cause analysis and rebuild of a high-power rocket after a recovery failure, with a SolidWorks avionics bay and an RP2040 flight computer to record the next flight.",
       "image": "https://cquirke.github.io/assets/og-l2-cert.jpg",
       "author": {
         "@type": "Person",
@@ -166,6 +166,8 @@
           <span class="tag">High-Power Rocketry</span>
           <span class="tag">Recovery Systems</span>
           <span class="tag">Failure Analysis</span>
+          <span class="tag">SolidWorks</span>
+          <span class="tag">OpenRocket</span>
           <span class="tag">Flight Computer Design</span>
         </div>
 
@@ -184,12 +186,16 @@
           </div>
           <div class="vital">
             <span class="vital-label">Stability</span>
-            <span class="vital-value">11.9% (L1) / 9% (L2)</span>
+            <span class="vital-value">1.44 calibers (rebuild)</span>
           </div>
           <div class="vital">
             <span class="vital-label">Status</span>
-            <span class="vital-value">Rebuilding — Adding Flight Computer</span>
+            <span class="vital-value">Rebuilding</span>
           </div>
+        </div>
+
+        <div class="project-media hero-media full-frame">
+          <img src="../assets/l2-rocket-cutaway-cad.jpg" alt="SolidWorks model of the L2 rocket with a transparent airframe showing the motor mount, coupler and avionics bay" width="2000" height="473" />
         </div>
 
         <!-- 30-second layer: the whole story at a glance -->
@@ -203,12 +209,12 @@
             <span class="stat-label">Knot failure and ripcord zippering</span>
           </div>
           <div class="stat">
-            <span class="stat-num">~$20</span>
-            <span class="stat-label">Custom flight computer in design</span>
+            <span class="stat-num">+0.51 cal</span>
+            <span class="stat-label">Predicted stability gained from the new avionics bay</span>
           </div>
           <div class="stat">
             <span class="stat-num">Next</span>
-            <span class="stat-label">Order the board, then bench and ground tests</span>
+            <span class="stat-label">Print the sled, then bench and ground tests</span>
           </div>
         </div>
 
@@ -217,6 +223,7 @@
           <a href="#root-cause">Root cause</a>
           <a href="#corrective-actions">Corrective actions</a>
           <a href="#rebuild">Rebuild</a>
+          <a href="#avionics-bay">Avionics bay</a>
           <a href="#flight-computer">Flight computer</a>
           <a href="#testing">Testing plan</a>
           <a href="#progress">Progress log</a>
@@ -232,7 +239,7 @@
           Built and flew a 4 inch diameter Blue Tube airframe rocket with the goal of certifying Level 1 and then Level 2 with Tripoli. The build used a 36" main parachute on a chute-release and ripcord dual-deploy setup, with no onboard avionics.
         </p>
         <p class="card-description">
-          The L2 flight did not recover cleanly, and having no electronics meant I had no data to explain why. This page documents what failed, why, and how I am fixing it: a structural rebuild, a ground-test campaign, and a custom flight computer so the re-flight produces measured data instead of guesses.
+          The L2 flight did not recover cleanly, and having no electronics meant I had no data to explain why. This page documents what failed, why, and how I am fixing it: a structural rebuild, a new avionics and camera bay, a ground-test campaign, and a custom flight computer so the re-flight produces measured data instead of guesses.
         </p>
       </div>
 
@@ -294,7 +301,7 @@
               <tr>
                 <td>Coning near apogee</td>
                 <td>9% stability margin at low velocity plus wind gusts</td>
-                <td>Re-simulate the rebuilt configuration with gusts and increase the margin if needed</td>
+                <td>Avionics bay placed forward, which raises the predicted margin from 0.93 to 1.44 calibers. Gust simulations are next</td>
               </tr>
               <tr>
                 <td>Week-long recovery, warped aft section</td>
@@ -304,7 +311,7 @@
               <tr>
                 <td>No data to diagnose the flight</td>
                 <td>No onboard avionics</td>
-                <td>Log altitude and acceleration on the re-flight, with a commercial altimeter as a cross-check</td>
+                <td>Log altitude and acceleration and film the re-flight, with a commercial altimeter as a cross-check</td>
               </tr>
             </tbody>
           </table>
@@ -322,6 +329,43 @@
             Rebuild in progress: damaged aft airframe being replaced. Splicing in new 4 inch airframe with a coupler.
           </figcaption>
         </figure>
+      </div>
+
+      <div class="detail-block" id="avionics-bay">
+        <h2 class="role-title">Avionics Bay and Full-Rocket CAD</h2>
+        <p class="card-description">
+          I modeled the whole rocket in SolidWorks and designed a bay to carry the electronics and a camera. The last flight had neither on board.
+        </p>
+        <figure class="project-media">
+          <img src="../assets/l2-avionics-sled-cad.jpg" alt="Avionics sled seen from both sides: flight computer board, battery and buzzer on one side, camera in its cradle on the other" width="1600" height="1130" loading="lazy" />
+          <figcaption>The two sides of the sled. Left: flight computer, battery, and buzzer. Right: camera in its cradle, facing out through the airframe.</figcaption>
+        </figure>
+        <ul class="detail-list">
+          <li><b>Sled:</b> one 93 x 137 mm printed PETG part with standoffs for a 60 x 80 mm Pico board, a battery pocket, and strap slots.</li>
+          <li><b>Mounting:</b> four blocks curved to match the airframe wall. The sled is held by two M3 screws into heat-set inserts, so it comes out without cutting anything.</li>
+          <li><b>Camera:</b> a separate cradle on four M3 screws, so a different camera only needs a new cradle.</li>
+          <li><b>Mass:</b> 249 g in total, of which 134 g is the printed parts and hardware.</li>
+        </ul>
+        <figure class="project-media">
+          <img src="../assets/l2-avionics-bay-installed-cad.jpg" alt="Avionics bay installed in the upper airframe behind the nose cone, with the airframe shown transparent" width="1440" height="500" loading="lazy" />
+          <figcaption>Bay installed just behind the nose cone, airframe shown see-through.</figcaption>
+        </figure>
+        <p class="card-description">
+          The bay sits just behind the nose cone, so its mass moves the center of gravity forward. That helps, because the last flight had a thin stability margin. OpenRocket gives this for the same J425 motor:
+        </p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <tr><th>J425 simulation</th><th>Before the bay</th><th>With the bay</th></tr>
+            <tr><td>Liftoff mass</td><td>2.68 kg</td><td>2.93 kg</td></tr>
+            <tr><td>Stability margin leaving the rod</td><td>0.93 calibers</td><td><b>1.44 calibers</b></td></tr>
+            <tr><td>Speed leaving a 1 m rod</td><td>16.7 m/s</td><td>15.6 m/s</td></tr>
+            <tr><td>Top speed</td><td>222 m/s (Mach 0.65)</td><td>205 m/s (Mach 0.60)</td></tr>
+            <tr><td>Apogee</td><td>1,016 m</td><td>987 m</td></tr>
+          </table>
+        </div>
+        <p class="card-description">
+          The margin was under the usual 1.0 caliber minimum and is now above it, for 29 m of altitude. The cost is a slower exit from the rod, which is close to the common 15 m/s guideline, so a longer rail is the next thing to check. The electronics masses are estimates until I weigh the finished parts.
+        </p>
       </div>
 
       <div class="detail-block" id="flight-computer">
@@ -391,6 +435,14 @@
           <li>
             <span class="log-date">Nov 2026</span>
             <span>Integrated flight computer board laid out in KiCad.</span>
+          </li>
+          <li>
+            <span class="log-date">Dec 2026</span>
+            <span>Full rocket and avionics bay modeled in SolidWorks. OpenRocket updated with the new masses.</span>
+          </li>
+          <li class="pending">
+            <span class="log-date">Planned</span>
+            <span>Sled, cradle, and mount blocks printed, fitted, and weighed.</span>
           </li>
           <li class="pending">
             <span class="log-date">Planned</span>
